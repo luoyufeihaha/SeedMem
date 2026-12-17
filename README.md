@@ -2,7 +2,7 @@
 
 **How little code does it take to give an AI agent memory that actually works?**
 
-SeedMem is a minimal reference implementation of agent memory in the design stage. The goal is to follow a correction from one session to the next, change the code, and test the result on your own task.
+SeedMem is a minimal reference implementation for people new to agent memory. It’s still in the design stage. The invoice example will let you trace a correction across sessions, change the code, and rerun the task to check the result. You’ll also be able to try SeedMem in your own agent.
 
 > **Memory begins where the conversation ends.**
 
@@ -27,7 +27,7 @@ This is a proposed experiment. The implementation and results are still to come.
 
 **让 AI Agent 拥有真正有效的记忆，最少需要多少代码？**
 
-SeedMem 是一份正在设计中的极简 Agent 记忆参考实现。我们希望你能看清一次纠正怎样改变下一次行动，再改一处代码，用自己的任务验证。
+SeedMem 是一份面向 Agent Memory 初学者的极简记忆参考实现，目前处于设计阶段。我们希望你能跟着发票归档示例，看一次纠正怎样改变下一次行动，再改一处代码、重跑示例，验证结果。你也可以把 SeedMem 接入自己的 Agent。
 
 > **当对话结束，记忆才开始。**
 
